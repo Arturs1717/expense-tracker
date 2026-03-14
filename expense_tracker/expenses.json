@@ -1,0 +1,14 @@
+[
+    {
+        "date": "2026-03-15",
+        "amount": 5.0,
+        "category": "Food",
+        "description": "Coffee"
+    },
+    {
+        "date": "0",
+        "amount": 0.0,
+        "category": "0",
+        "description": "0"
+    }
+]
